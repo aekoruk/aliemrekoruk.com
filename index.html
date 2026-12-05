@@ -50,7 +50,7 @@
   <div class="wrap">
     <div class="coords mono">
       <span><b></b>Mississippi Sound &amp; Bight · 30.3°N 89.0°W</span>
-      <span>Ph.D. Researcher · University of Southern Mississippi</span>
+      <span>Ph.D. Researcher · USM Graduate Student Hall of Fame 2027</span>
     </div>
 
     <h1 class="name" id="name" aria-label="Ali Emre Koruk">
@@ -105,9 +105,9 @@
 <!-- ======================= STATS ======================= -->
 <div class="wrap">
   <div class="stats">
-    <div class="stat"><div class="v"><span data-count="18">18</span></div><div class="k">publications, talks &amp; posters since 2022</div></div>
-    <div class="stat"><div class="v">0.99<small>r</small></div><div class="k">peak surrogate–ocean model correlation on unseen scenarios</div></div>
-    <div class="stat"><div class="v"><span data-count="2.9" data-dec="1">2.9</span><small>TB</small></div><div class="k">model output per simulated year, compressed into ML in seconds</div></div>
+    <div class="stat"><div class="v"><span data-count="20">20</span></div><div class="k">publications, talks &amp; accepted abstracts since 2022</div></div>
+    <div class="stat"><div class="v">≈0.90<small>NSE</small></div><div class="k">ML surrogate skill on held-out ocean-model simulations</div></div>
+    <div class="stat"><div class="v"><span data-count="8">8</span></div><div class="k">ocean-model simulations used to train the ML surrogates</div></div>
     <div class="stat"><div class="v"><span data-count="24">24</span></div><div class="k">Gulf of Mexico WW3 stations in the wave climatology study</div></div>
     <div class="stat"><div class="v"><span data-count="42">42</span></div><div class="k">undergraduates taught across three lab sections</div></div>
     <div class="stat"><div class="v">#1</div><div class="k">in Civil Engineering and the College of Engineering, Uludağ (2021)</div></div>
@@ -170,17 +170,17 @@
         <div class="txt">
           <span class="mono tag">02 · Machine learning &amp; XAI</span>
           <h3>Surrogates that think in seconds</h3>
-          <p>With Tulane University (Dr. Omer Mermer, Prof. Ibrahim Demir), I train <b>XGBoost, Gradient Boosting and Random Forest</b> surrogates on eight msbCOAWST simulations to predict salinity in the Western Mississippi Sound. On unseen scenarios they track the ocean model at <b>r = 0.97–0.99</b>.</p>
-          <p><b>SHAP</b> explanations show what drives the response: chiefly spillway discharge over the preceding 30–60 days and time since the last opening. The next step turns this into near-real-time mitigation planning and an early-warning framework for freshwater-diversion decisions.</p>
+          <p>I am developing machine-learning surrogates of the <b>msbCOAWST</b> ocean model to predict salinity in the Western Mississippi Sound under different Bonnet Carré Spillway operations. Tree-based models (<b>Random Forest, Gradient Boosting, XGBoost</b>) are trained on eight simulations and tested on simulations held out from training. On these held-out simulations, the best models reach an <b>NSE of about 0.90</b>.</p>
+          <p><b>SHAP</b> is used to explain what drives the predictions. This work is in progress, in collaboration with Tulane University. The next step is faster scenario testing for freshwater-diversion decisions.</p>
           <div class="chips"><span class="chip hot">XGBoost</span><span class="chip hot">SHAP</span><span class="chip">Gradient Boosting</span><span class="chip">Random Forest</span><span class="chip">Decision support</span><span class="chip">CSC 648 Deep Learning</span></div>
         </div>
         <div class="viz">
           <div class="race">
             <div class="mono" style="color:var(--muted)">Time to answer one operational question</div>
-            <div class="lane2 slow"><div class="top"><span>Ocean model (msbCOAWST on HPC)</span><span id="tSlow">0.0 days</span></div><div class="bar2"><i id="bSlow"></i></div></div>
-            <div class="lane2 fast"><div class="top"><span>ML surrogate</span><span id="tFast">0.0 s</span></div><div class="bar2"><i id="bFast"></i></div></div>
+            <div class="lane2 slow"><div class="top"><span>Ocean model (msbCOAWST on HPC)</span><span id="tSlow">days of HPC time</span></div><div class="bar2"><i id="bSlow"></i></div></div>
+            <div class="lane2 fast"><div class="top"><span>ML surrogate</span><span id="tFast">seconds</span></div><div class="bar2"><i id="bFast"></i></div></div>
             <button class="btn" id="raceBtn" type="button">Run both again</button>
-            <div class="rbig"><div>0.97–0.99<small>correlation with ocean model</small></div><div>~2.9 TB<small>output per simulated year</small></div></div>
+            <div class="rbig"><div>≈ 0.90<small>NSE on held-out simulations (bottom salinity)</small></div><div>8<small>ocean-model simulations</small></div></div>
           </div>
           <span class="cap">Illustrative race · days vs. seconds</span>
         </div>
@@ -420,10 +420,18 @@
       <div class="mono">Awards &amp; honors</div>
       <h2>Recognition<br>&amp; <em>funding</em></h2>
     </div>
+    <div class="hof reveal">
+      <a class="hof-img" href="hall-of-fame-2027.jpg" target="_blank" rel="noopener"><img src="hall-of-fame-2027.jpg" alt="Ali Emre Koruk, inducted into the 2027 Graduate Student Hall of Fame at The University of Southern Mississippi" width="1080" height="1350" loading="lazy"></a>
+      <div class="hof-txt">
+        <span class="mono">2027 · The University of Southern Mississippi</span>
+        <h3>Graduate Student <em>Hall of Fame</em></h3>
+        <p>Selected by the Dean and Associate Dean of the College of Arts and Sciences as one of the top graduate students in the College, and inducted into the USM Graduate School Hall of Fame. Portraits are unveiled during Graduate Student Appreciation Week in April 2027 and displayed in the Graduate School for one year.</p>
+        <div class="chips"><span class="chip hot">Hall of Fame 2027</span><span class="chip">Marine Science Scholar Fellowship 2026–27</span><span class="chip">Spring Graduate Travel Award</span><span class="chip">Bays and Bayous 2027</span></div>
+      </div>
+    </div>
     <div class="honors reveal">
-      <div class="hon feat"><span class="y">2026–27</span><div><h4>Marine Science Scholar Fellowship</h4><p>Selected by faculty vote of the USM Division of Marine Science. One full academic year of funding recognizing research productivity, scholarly impact and commitment to coastal resilience research.</p></div></div>
-      <div class="hon"><span class="y">2026</span><div><h4>USM Graduate Competitive Travel Award <span class="pend">pending</span></h4><p>To present ML surrogate research at Bays and Bayous 2027, Mobile, AL.</p></div></div>
-      <div class="hon"><span class="y">2026</span><div><h4>Graduate Student Travel Award, College of Arts &amp; Sciences <span class="pend">pending</span></h4><p>To present AI-driven surrogate modeling at State of the Coast 2027, New Orleans.</p></div></div>
+            <div class="hon feat"><span class="y">2026–27</span><div><h4>Marine Science Scholar Fellowship</h4><p>Selected by faculty vote of the USM Division of Marine Science. One full academic year of funding recognizing research productivity, scholarly impact and commitment to coastal resilience research.</p></div></div>
+      <div class="hon"><span class="y">2026</span><div><h4>Spring Graduate Travel Award, USM Graduate School</h4><p>Competitive award ($500, with additional School support) to present ML surrogate research at Bays and Bayous 2027, Mobile, AL.</p></div></div>
       <div class="hon"><span class="y">2026</span><div><h4>Certified in Research Ethics &amp; Open Science</h4><p>BE GREAT Program (NSF-supported), University of Southern Mississippi.</p></div></div>
       <div class="hon"><span class="y">2025</span><div><h4>AMS Student Presenter Travel Award</h4><p>American Meteorological Society, for river discharge variability research at the AMS Annual Meeting.</p></div></div>
       <div class="hon"><span class="y">2024</span><div><h4>Graduate Student Travel Award</h4><p>USM College of Arts &amp; Sciences, for Bonnet Carré Spillway modeling research.</p></div></div>
